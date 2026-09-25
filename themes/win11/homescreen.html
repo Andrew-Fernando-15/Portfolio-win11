@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mr.Fernando OS</title>
+    <link rel="stylesheet" href="css/homescreen.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+</head>
+
+<body>
+
+<div class="desktop">
+
+    <div class="clockBox">
+        <h1 id="day">SUNDAY</h1>
+        <p id="date">10 MARCH, 2024</p>
+        <p id="time">12:00 AM</p>
+    </div>
+
+    <div class="icon-column">
+
+        <button class="icon" data-window="grow-window" data-type="app">
+            <img src="assets/icons/flower.png" alt="Click To Grow Flower" />
+            <span>Click To Grow</span>
+        </button>
+
+        <button class="icon" data-window="about-window" data-type="card">
+            <img src="assets/icons/Aboutme.png" alt="About Andrew" />
+            <span>About Me</span>
+        </button>
+
+        <button class="icon" data-window="cmd-window" data-type="app">
+            <img src="assets/icons/arch.png">
+            <span>Terminal</span>
+        </button>
+
+        <button class="icon" data-window="explorer-window" data-type="app">
+            <img src="assets/icons/File.png" alt="Files" />
+            <span>Files</span>
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- WINDOWS -->
+
+<div class="window hidden window-social" id="git-window">
+
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>GitHub</span>
+    </div>
+
+    <div class="window-body github-body">
+        
+        <!-- GitHub Profile Container -->
+        <div class="github-profile-container">
+            
+            <!-- Left Column -->
+            <div class="github-left-column">
+                
+                <!-- Avatar -->
+                <div class="github-avatar-container">
+                    <img src="assets/images/Andrew.jpg" alt="Profile" class="github-avatar">
+                </div>
+
+                <!-- Username -->
+                <h3 class="github-username">andrew-fernando-15</h3>
+
+                <!-- Join Date -->
+                <p class="github-join-date">Joined 2024</p>
+
+            </div>
+
+            <!-- Right Column -->
+            <div class="github-right-column">
+                
+                <!-- Full Name -->
+                <h2 class="github-full-name">Andrew Amirtharaj Fernando</h2>
+
+                <!-- Bio -->
+                <p class="github-bio">
+                    AI Engineer • Web Developer<br>
+                    Building intelligent tools and creative software.
+                </p>
+
+                <!-- Stats -->
+                <div class="github-stats">
+                    <div class="github-stat-item">
+                        <span class="github-stat-number">6</span>
+                        <span class="github-stat-label">repositories</span>
+                    </div>
+                    <span class="github-stat-separator">•</span>
+                    <div class="github-stat-item">
+                        <span class="github-stat-number">5</span>
+                        <span class="github-stat-label">followers</span>
+                    </div>
+                    <span class="github-stat-separator">•</span>
+                    <div class="github-stat-item">
+                        <span class="github-stat-number">5</span>
+                        <span class="github-stat-label">following</span>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="github-action-buttons">
+                    <button class="github-btn github-btn-projects" id="github-view-projects">View Projects</button>
+                    <button class="github-btn github-btn-message" id="github-message">Message</button>
+                    <button class="github-btn github-btn-open" id="github-open">Open GitHub</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="window hidden window-social" id="portfolio-window">
+
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>Projects</span>
+    </div>
+
+    <div class="window-body portfolio-body">
+
+        <div class="portfolio-tabs" id="portfolio-tabs">
+            <button class="tab-btn active" data-filter="all">All</button>
+            <button class="tab-btn" data-filter="desktop-os">Desktop OS</button>
+            <button class="tab-btn" data-filter="experiments">Experiments</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid">
+            
+            <!-- Project Card : Samurai OS -->
+            <div class="project-card" data-category="desktop-os">
+                <div class="project-preview">
+                    <img src="assets/images/homescreen.png" alt="Samurai OS Desktop" class="project-image">
+                </div>
+                <div class="project-brief">
+                    <h3 class="project-title">Andrew OS</h3>
+                    <p class="project-description">A web-based operating system interface with a minimal Samurai aesthetic, featuring draggable windows, a taskbar, and built-in apps.</p>
+                </div>
+                <div class="project-expanded" style="display: none;">
+                    <img src="assets/images/homescreen.png" alt="Samurai OS Desktop" class="project-expanded-image">
+                    <h3>Samurai OS</h3>
+                    <p>
+                    Samurai OS is a browser-based desktop environment that simulates an operating system experience.
+                    It features a desktop layout with icons, draggable application windows, a taskbar, and built-in tools
+                    like a terminal and interactive apps. The project focuses on recreating the feel of a lightweight
+                    operating system while running entirely in the browser.
+                    </p>
+                    <p>
+                    The interface is inspired by classic desktop environments while maintaining a clean and modern
+                    Samurai-themed design. Users can open applications inside the desktop, interact with windows,
+                    and explore different features without leaving the page.
+                    </p>
+                    <p class="tech-stack">
+                        <strong>Tech:</strong> HTML, CSS, JavaScript
+                    </p>
+                    <div class="project-buttons">
+                        <a href="https://andrew-fernando-15.github.io/Portfolio-3/" target="_blank" class="project-btn live-btn">
+                            Live Project
+                        </a>
+                        <a href="https://github.com/Andrew-Fernando-15/" target="_blank" class="project-btn github-btn">
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="project-card" data-category="desktop-os">
+                <div class="project-preview">
+                    <img src="assets/images/WinXP.png" alt="AndrewXP - Windows XP Web Desktop" class="project-image">
+                </div>
+                <div class="project-brief">
+                    <h3 class="project-title">AndrewXP - Windows XP Web Desktop</h3>
+                    <p class="project-description">A nostalgic Windows XP style web desktop with Start Menu, draggable windows, and a command prompt.</p>
+                </div>
+                <div class="project-expanded" style="display: none;">
+                    <img src="assets/images/WinXp.png" alt="AndrewXP - Windows XP Web Desktop" class="project-expanded-image">
+                    <h3>AndrewXP - Windows XP Web Desktop</h3>
+                    <p>A nostalgic Windows XP style web desktop recreated in the browser. It includes a working Start Menu, draggable windows, classic UI elements, and a command prompt to simulate the Windows XP experience.</p>
+                    <p class="tech-stack"><strong>Tech:</strong> HTML5, CSS3, JavaScript</p>
+                    <div class="project-buttons">
+                        <a href="https://Andrew-Fernando-15.github.io/Portfolio-Win-Xp/intro.html" target="_blank" class="project-btn live-btn">Live</a>
+                        <a href="https://github.com/Andrew-Fernando-15/Portfolio-Win-Xp-" target="_blank" class="project-btn github-btn">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 3 -->
+            <div class="project-card" data-category="experiments">
+                <div class="project-preview">
+                    <img src="assets/images/Grow.png" alt="AndrewXP - Windows XP Web Desktop" class="project-image">
+                </div>
+                <div class="project-brief">
+                    <h3 class="project-title">Click to Grow Flower</h3>
+                    <p class="project-description">Click anywhere on the canvas to grow a new flower, and use the “clean the screen” button to reset the canvas.</p>
+                </div>
+                <div class="project-expanded" style="display: none;">
+                    <img src="assets/images/Grow.png" alt="Click" class="project-expanded-image">
+                    <h3>Click to Grow Flower</h3>
+                    <p>An interactive WebGL sketch where you draw with procedural flowers using a custom GLSL fragment shader and Three.js.
+Click anywhere on the canvas to grow a new flower, and use the “clean the screen” button to reset the canvas. Click or tap anywhere to grow randomized flowers with stems on a full-screen canvas.
+                    </p>
+                    <p class="tech-stack"><strong>Tech:</strong> HTML5, CSS3, JavaScript</p>
+                    <div class="project-buttons">
+                        <a href="https://Andrew-Fernando-15.github.io/Click-to-grow-flower/" target="_blank" class="project-btn live-btn">Live</a>
+                        <a href="https://github.com/Andrew-Fernando-15/Click-to-grow-flower" target="_blank" class="project-btn github-btn">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ABOUT ME CARD WINDOW -->
+<div class="window hidden window-card" id="about-window">
+
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>About</span>
+    </div>
+
+    <div class="window-body">
+        <!-- Card container with perspective for 3D flip -->
+        <div class="card-container" style="perspective: 1000px; width: 420px; height: 240px; margin: auto;">
+
+            <div class="card" id="aboutCard">
+
+                <!-- FRONT SIDE -->
+                <div class="card-face card-front">
+                    <div class="card-left">
+                        <img src="assets/images/logo.png" alt="Logo" class="card-logo">
+                    </div>
+                    <div class="card-right">
+                        <h2 class="card-name">Andrew Fernando</h2>
+                        <p class="card-role">Developer / Student</p>
+                    </div>
+                    <button class="flip-btn front-arrow" aria-label="Flip to back" onclick="flipCard()">→</button>
+                </div>
+
+                <!-- BACK SIDE -->
+                <div class="card-face card-back">
+                    <h3 class="card-back-name">Andrew Amirtharaj Fernando</h3>
+                    <p class="card-label">About / Contact</p>
+                    <div class="card-info">
+                        <p><b>Status:</b>    Student</p>
+                        <p><b>GitHub:</b>Andrew-Fernando-15</p>
+                        <p><b>LinkedIn:</b>linkedin.com/in/andrew-fernando</p>
+                        <p><b>Contact:</b>andrewafdo@gmail.com</p>
+                        <p><b>Location:</b> Mumbai, Maharashtra, India</p>
+                    </div>
+                    <button class="flip-btn back-arrow" aria-label="Flip to front" onclick="flipCard()">←</button>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<div class="window hidden window-app" id="cmd-window">
+
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>Command Prompt</span>
+    </div>
+
+    <div class="window-body cmd-body">
+
+        <div id="cmd-output"></div>
+
+        <div class="cmd-input-line">
+            <span>C:\></span>
+            <input id="cmd-input" autocomplete="off">
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="window hidden window-social" id="linkedin-window">
+
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>LinkedIn</span>
+    </div>
+
+    <div class="window-body linkedin-body">
+        
+        <!-- Cover Banner -->
+        <div class="linkedin-cover-banner"></div>
+
+        <!-- Profile Section -->
+        <div class="linkedin-profile-section">
+            
+            <!-- Profile Image -->
+            <div class="linkedin-profile-pic-container">
+                <img src="assets/images/Andrew.jpg" alt="Profile" class="linkedin-profile-pic">
+            </div>
+
+            <!-- Profile Info -->
+            <div class="linkedin-profile-info">
+                <h2 class="linkedin-name">Andrew Amirtharaj Fernando</h2>
+                <p class="linkedin-headline">Computer Engineering Student | AI Developer | AI Enthusiast</p>
+                
+                <div class="linkedin-location-connections">
+                    <span class="linkedin-location">Mumbai, India</span>
+                    <span class="linkedin-bullet">•</span>
+                    <span class="linkedin-connections">500+ connections</span>
+                </div>
+
+                <p class="linkedin-bio">
+                    I turn ideas into intelligent tools.<br>AI engineer exploring where code learns and systems think.
+                </p>
+
+                <!-- Action Buttons -->
+                <div class="linkedin-action-buttons">
+                    <button class="linkedin-btn linkedin-btn-connect" id="linkedin-connect">Connect</button>
+                    <button class="linkedin-btn linkedin-btn-message" id="linkedin-message">Message</button>
+                    <button class="linkedin-btn linkedin-btn-portfolio" id="linkedin-portfolio">View Portfolio</button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="window hidden window-social" id="instagram-window">
+
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>Instagram</span>
+    </div>
+
+    <div class="window-body instagram-body">
+        
+        <!-- Profile Header -->
+        <div class="instagram-profile-header">
+            <div class="profile-pic-container">
+                <img src="assets/images/User-0.png" alt="Profile" class="profile-pic">
+            </div>
+            
+            <div class="profile-info">
+                <div class="username-section">
+                    <h2 class="username">andrew__263739</h2>
+                </div>
+                
+                <div class="stats-section">
+                    <div class="stat">
+                        <span class="stat-number">0</span>
+                        <span class="stat-label">Posts</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">176</span>
+                        <span class="stat-label">Followers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">226</span>
+                        <span class="stat-label">Following</span>
+                    </div>
+                </div>
+                
+                <div class="bio-section">
+                    <p class="bio-title">Student Developer</p>
+                    <p class="bio-text">Computer Engineer</p>
+                    <p class="bio-text">AI Projects</p>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="btn btn-primary" id="instagram-view-work">View Work</button>
+                    <button class="btn btn-neutral" id="instagram-message">Message</button>
+                    <button class="btn btn-outline" id="instagram-open">Open Instagram</button>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+
+</div>
+
+
+<div class="window hidden window-app" id="explorer-window">
+
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>File Explorer</span>
+    </div>
+
+    <div class="window-body explorer-body">
+        <!-- Toolbar -->
+        <div class="explorer-toolbar">
+            <div class="explorer-nav-group">
+                <button class="explorer-btn explorer-btn-icon" id="explorer-back" title="Back">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 6 9 12 15 18"/></svg>
+                </button>
+                <button class="explorer-btn explorer-btn-icon" title="Forward" disabled>
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>
+                </button>
+            </div>
+            <div class="explorer-nav-group">
+                <button class="explorer-btn explorer-btn-icon" id="explorer-view" title="View">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                </button>
+                <button class="explorer-btn explorer-btn-icon" id="explorer-sort" title="Sort">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6v14"/><path d="M5 9l3-3 3 3"/><path d="M16 18V4"/><path d="M13 15l3 3 3-3"/></svg>
+                </button>
+                <button class="explorer-btn explorer-btn-icon" id="explorer-new" title="New">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </button>
+            </div>
+            <input type="text" class="explorer-search" placeholder="Search">
+        </div>
+
+        <!-- Main Container with Sidebar and File Area -->
+        <div class="explorer-container">
+            <!-- Sidebar -->
+            <div class="explorer-sidebar">
+                <div class="sidebar-section">
+                    <div class="sidebar-title">Favorites</div>
+                    <div class="sidebar-item" data-nav="Desktop"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/></svg> Desktop</div>
+                    <div class="sidebar-item" data-nav="Downloads"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v9"/><polyline points="8 9 12 13 16 9"/><path d="M5 17h14"/></svg> Downloads</div>
+                    <div class="sidebar-item" data-nav="Documents"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="1.5"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="13" y2="16"/></svg> Documents</div>
+                    <div class="sidebar-item" data-nav="Pictures"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5-4 4-3-3-5 5"/></svg> Pictures</div>
+                    <div class="sidebar-item" data-nav="Music"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg> Music</div>
+                    <div class="sidebar-item" data-nav="Videos"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="1.5"/><path d="M3 10h18"/><path d="M7 6l2 4M12 6l2 4M17 6l2 4"/></svg> Videos</div>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="sidebar-title">Locations</div>
+                    <div class="sidebar-item" data-nav="ThisPC"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="10" rx="1.5"/><path d="M2 19h20"/></svg> This PC</div>
+                    <div class="sidebar-item" data-nav="Network"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="3" y1="12" x2="21" y2="12"/><path d="M12 3c2.5 3 2.5 15 0 18"/><path d="M12 3c-2.5 3-2.5 15 0 18"/></svg> Network</div>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="sidebar-title">Tags</div>
+                    <div class="sidebar-tag"><span class="tag-dot" style="background:#ff5f57"></span>Urgent</div>
+                    <div class="sidebar-tag"><span class="tag-dot" style="background:#febc2e"></span>Work</div>
+                    <div class="sidebar-tag"><span class="tag-dot" style="background:#28c840"></span>Personal</div>
+                </div>
+            </div>
+
+            <!-- File Area -->
+            <div class="explorer-main">
+                <!-- Breadcrumb -->
+                <div class="explorer-breadcrumb" id="explorer-breadcrumb">
+                    This PC
+                </div>
+                
+                <!-- File Grid -->
+                <div class="explorer-grid" id="file-system"></div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+<div class="window hidden window-app" id="settings-window">
+
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>Settings</span>
+    </div>
+
+    <div class="window-body settings-body">
+
+        <!-- Sidebar -->
+        <div class="settings-sidebar">
+            <input type="text" class="settings-search" placeholder="Search">
+
+            <div class="settings-profile">
+                <img src="assets/images/Andrew.jpg" alt="Andrew">
+                <div class="settings-profile-info">
+                    <strong>Andrew Fernando</strong>
+                    <span>Portfolio Account</span>
+                </div>
+            </div>
+
+            <div class="settings-nav">
+                <div class="settings-nav-item"><span class="settings-nav-icon"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a16 16 0 0 1 20 0"/><path d="M5.5 12a11 11 0 0 1 13 0"/><path d="M9 15.5a6 6 0 0 1 6 0"/><circle cx="12" cy="19" r="1" fill="currentColor" stroke="none"/></svg></span>Wi-Fi</div>
+                <div class="settings-nav-item"><span class="settings-nav-icon"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5L17.5 17.5L12 23V1L17.5 6.5L6.5 17.5"/></svg></span>Bluetooth</div>
+                <div class="settings-nav-item"><span class="settings-nav-icon"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="3" y1="12" x2="21" y2="12"/><path d="M12 3c2.5 3 2.5 15 0 18"/><path d="M12 3c-2.5 3-2.5 15 0 18"/></svg></span>Network</div>
+                <div class="settings-nav-item"><span class="settings-nav-icon"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="18" height="10" rx="2"/><line x1="22" y1="10" x2="22" y2="14"/><rect x="4.5" y="9.5" width="9" height="5" fill="currentColor" stroke="none"/></svg></span>Energy</div>
+
+                <div class="settings-nav-divider"></div>
+
+                <div class="settings-nav-item"><span class="settings-nav-icon"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 13a7.6 7.6 0 0 0 0-2l2-1.5-2-3.4-2.3.9a7.7 7.7 0 0 0-1.7-1L15 3.6h-4l-.4 2.4a7.7 7.7 0 0 0-1.7 1l-2.3-.9-2 3.4L6.6 11a7.6 7.6 0 0 0 0 2l-2 1.5 2 3.4 2.3-.9c.5.4 1.1.75 1.7 1l.4 2.4h4l.4-2.4c.6-.25 1.2-.6 1.7-1l2.3.9 2-3.4-2-1.5z"/></svg></span>General</div>
+                <div class="settings-nav-item"><span class="settings-nav-icon"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="7" r="1.1" fill="currentColor" stroke="none"/><path d="M7 10h10M12 10v5M9 19l3-4 3 4"/></svg></span>Accessibility</div>
+                <div class="settings-nav-item active" data-pane="appearance"><span class="settings-nav-icon"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 0 20c1.5 0 2-1 2-2s-.5-1.5-.5-2.5S14 16 15 16h2a4 4 0 0 0 4-4c0-5.5-4.5-10-9-10z"/><circle cx="7.5" cy="10.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="7" r="1.1" fill="currentColor" stroke="none"/><circle cx="16.5" cy="10.5" r="1.1" fill="currentColor" stroke="none"/></svg></span>Appearance</div>
+                <div class="settings-nav-item"><span class="settings-nav-icon"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="14" y2="18"/></svg></span>Menu Bar</div>
+                <div class="settings-nav-item"><span class="settings-nav-icon"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/></svg></span>Desktop &amp; Dock</div>
+                <div class="settings-nav-item"><span class="settings-nav-icon"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="10" rx="1.5"/><rect x="9" y="10" width="14" height="10" rx="1.5"/></svg></span>Displays</div>
+                <div class="settings-nav-item"><span class="settings-nav-icon"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>Spotlight</div>
+            </div>
+        </div>
+
+        <!-- Main content -->
+        <div class="settings-main">
+
+            <h2 class="settings-heading">Appearance</h2>
+
+            <div class="settings-card">
+                <div class="settings-row-title">Choose the appearance for your OS.</div>
+                <div class="appearance-options">
+
+                    <button class="appearance-option" data-theme="auto">
+                        <div class="appearance-preview auto"></div>
+                        <span>Auto</span>
+                    </button>
+
+                    <button class="appearance-option active" data-theme="light">
+                        <div class="appearance-preview light"></div>
+                        <span>Light</span>
+                    </button>
+
+                    <button class="appearance-option" data-theme="dark">
+                        <div class="appearance-preview dark"></div>
+                        <span>Dark</span>
+                    </button>
+
+                </div>
+            </div>
+
+            <div class="settings-card">
+                <div class="settings-row-title">Theme Color</div>
+                <div class="accent-colors">
+                    <button class="accent-swatch multicolor" data-color="multicolor" title="Multicolor"></button>
+                    <button class="accent-swatch active" data-color="#0a84ff" style="background:#0a84ff" title="Blue"></button>
+                    <button class="accent-swatch" data-color="#7e4fd4" style="background:#7e4fd4" title="Purple"></button>
+                    <button class="accent-swatch" data-color="#ec4899" style="background:#ec4899" title="Pink"></button>
+                    <button class="accent-swatch" data-color="#ef4444" style="background:#ef4444" title="Red"></button>
+                    <button class="accent-swatch" data-color="#f97316" style="background:#f97316" title="Orange"></button>
+                    <button class="accent-swatch" data-color="#eab308" style="background:#eab308" title="Yellow"></button>
+                    <button class="accent-swatch" data-color="#22c55e" style="background:#22c55e" title="Green"></button>
+                </div>
+            </div>
+
+            <div class="settings-card">
+                <div class="settings-row-title">Choose your wallpaper</div>
+                <div class="wallpaper-options" id="wallpaper-options">
+                    <!-- thumbnails injected by homescreen.js from the wallpapers[] list -->
+                </div>
+                <button class="wallpaper-apply-btn" id="wallpaper-apply-btn" disabled>Apply</button>
+                <div class="wallpaper-hint">Applies when you minimize this window.</div>
+            </div>
+
+            <div class="settings-card settings-toggle-row">
+                <span>Tint window background with wallpaper color</span>
+                <label class="switch">
+                    <input type="checkbox">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="settings-card settings-toggle-row">
+                <span>Show scroll bars automatically</span>
+                <label class="switch">
+                    <input type="checkbox" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="window hidden window-app" id="grow-window">
+
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>Click To Grow</span>
+    </div>
+
+    <div class="window-body grow-body">
+        <iframe
+            src="https://andrew-fernando-15.github.io/Click-to-grow-flower/"
+            class="grow-iframe">
+        </iframe>
+    </div>
+
+</div>
+
+
+<!-- GAMES WINDOW -->
+<div class="window hidden window-app" id="games-window">
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>Games</span>
+    </div>
+    <div class="window-body portfolio-body">
+        <div class="portfolio-grid">
+
+            <div class="project-card" id="launch-tetris">
+                <div class="project-preview">
+                    <img src="assets/images/tetris.jfif" class="project-image">
+                </div>
+                <div class="project-brief">
+                    <h3 class="project-title">Tetris</h3>
+                    <p class="project-description">Classic block stacking puzzle game. Stack and clear lines to score!</p>
+                </div>
+            </div>
+
+            <div class="project-card" id="launch-snake">
+                <div class="project-preview">
+                    <img src="assets/images/snake.jfif" class="project-image">
+                </div>
+                <div class="project-brief">
+                    <h3 class="project-title">Snake</h3>
+                    <p class="project-description">Guide the snake, eat the food, don't hit the walls!</p>
+                </div>
+            </div>
+
+            <div class="project-card" id="launch-connect4">
+                <div class="project-preview">
+                    <img src="assets/images/connect4.jfif" class="project-image">
+                </div>
+                <div class="project-brief">
+                    <h3 class="project-title">Connect 4</h3>
+                    <p class="project-description">Drop your discs, connect four in a row to win!</p>
+                </div>
+            </div>
+
+            <div class="project-card" id="launch-wordattack">
+                <div class="project-preview">
+                    <img src="assets/images/type.jfif" class="project-image">
+                </div>
+                <div class="project-brief">
+                    <h3 class="project-title">Word Attack</h3>
+                    <p class="project-description">Form words from letters to score points!</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- TETRIS WINDOW -->
+<div class="window hidden window-app" id="tetris-window">
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>Tetris</span>
+    </div>
+    <div class="window-body game-body">
+        <iframe src="https://Andrew-Fernando-15.github.io/Projects/tetris-game/index.html" class="game-iframe"></iframe>
+    </div>
+</div>
+
+<!-- SNAKE WINDOW -->
+<div class="window hidden window-app" id="snake-window">
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>Snake</span>
+    </div>
+    <div class="window-body game-body">
+        <iframe src="https://Andrew-Fernando-15.github.io/Projects/snake-game/index.html" class="game-iframe"></iframe>
+    </div>
+</div>
+
+<!-- CONNECT4 WINDOW -->
+<div class="window hidden window-app" id="connect4-window">
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>Connect 4</span>
+    </div>
+    <div class="window-body game-body">
+        <iframe src="https://Andrew-Fernando-15.github.io/Projects/connect4-game/index.html" class="game-iframe"></iframe>
+    </div>
+</div>
+
+<div class="window hidden window-app" id="wordattack-window">
+    <div class="window-header">
+        <div class="window-controls">
+            <button class="close-btn close"></button>
+            <button class="min-btn minimize"></button>
+            <button class="max-btn maximize"></button>
+        </div>
+        <span>Word Attack</span>
+    </div>
+    <div class="window-body game-body">
+        <iframe src="https://Andrew-Fernando-15.github.io/Projects/wordattack-game/index.html" class="game-iframe"></iframe>
+    </div>
+</div>
+
+
+<!-- TASKBAR -->
+
+<div class="taskbar">
+
+    <button id="start-button" class="taskbar-icon">
+        <img src="assets/images/logo.png">
+    </button>
+
+    <div class="input-wrapper" id="task-search">
+
+        <button class="search-icon" id="search-toggle">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+
+        <input placeholder="Search..." class="input" type="text" id="taskbar-search-input" autocomplete="off">
+
+    </div>
+
+    <div id="taskbar-apps"></div>
+
+</div>
+
+
+<!-- START MENU -->
+
+<div id="start-menu">
+
+    <div class="start-rail">
+        <span class="rail-icon active" title="All Applications">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a1 1 0 0 1 1-1h4l2 2h9a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7z"/></svg>
+        </span>
+        <span class="rail-icon" title="About">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M5 20c0-3.5 3.1-6 7-6s7 2.5 7 6"/></svg>
+        </span>
+        <span class="rail-icon" title="Projects">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M8 8V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><line x1="3" y1="13" x2="21" y2="13"/></svg>
+        </span>
+        <span class="rail-icon" title="Files">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        </span>
+        <span class="rail-icon" title="Terminal">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="10" rx="1.5"/><path d="M2 19h20"/></svg>
+        </span>
+        <span class="rail-icon" title="Photos">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-2h6l2 2h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.2"/></svg>
+        </span>
+    </div>
+
+    <div class="start-content">
+
+        <div class="start-top">
+            <span class="start-title">All Applications</span>
+            <input type="text" placeholder="Application name" id="start-search-input" autocomplete="off">
+        </div>
+
+        <div class="start-grid">
+
+            <button class="icon" data-window="about-window" data-type="card">
+                <img src="assets/icons/Aboutme.png">
+                <span>About</span>
+            </button>
+
+            <button class="icon" data-window="portfolio-window" data-type="social">
+                <img src="assets/icons/project.png">
+                <span>Project</span>
+            </button>
+
+            <button class="icon" data-window="cmd-window" data-type="app">
+                <img src="assets/icons/arch.png">
+                <span>Terminal</span>
+            </button>
+
+            <button class="icon" data-window="grow-window" data-type="app">
+                <img src="assets/icons/flower.png">
+                <span>Click To Grow</span>
+            </button>
+
+            <button class="icon" data-window="git-window" data-type="social">
+                <img src="assets/icons/git.png">
+                <span>GitHub</span>
+            </button>
+
+            <button class="icon" data-window="linkedin-window" data-type="social">
+                <img src="assets/icons/linkedin.png">
+                <span>LinkedIn</span>
+            </button>
+
+            <button class="icon" data-window="instagram-window" data-type="social">
+                <img src="assets/icons/Instagram.png">
+                <span>Instagram</span>
+            </button>
+
+            <button class="icon" data-window="explorer-window" data-type="app">
+                <img src="assets/icons/File.png">
+                <span>Files</span>
+            </button>
+
+            <button class="icon" data-window="games-window" data-type="app">
+                <img src="assets/icons/game.png">
+                <span>Games</span>
+            </button>
+
+        </div>
+
+        <div id="start-search-empty" class="hidden" style="text-align:center; opacity:0.6; padding: 12px; font-size: 13px;">
+            No apps found
+        </div>
+
+        <div class="start-bottom">
+            <button id="start-settings-btn"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px;"><circle cx="12" cy="12" r="3"/><path d="M19.4 13a7.6 7.6 0 0 0 0-2l2-1.5-2-3.4-2.3.9a7.7 7.7 0 0 0-1.7-1L15 3.6h-4l-.4 2.4a7.7 7.7 0 0 0-1.7 1l-2.3-.9-2 3.4L6.6 11a7.6 7.6 0 0 0 0 2l-2 1.5 2 3.4 2.3-.9c.5.4 1.1.75 1.7 1l.4 2.4h4l.4-2.4c.6-.25 1.2-.6 1.7-1l2.3.9 2-3.4-2-1.5z"/></svg>Settings</button>
+            <button><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px;"><path d="M12 2v8"/><path d="M18.4 6.6a9 9 0 1 1-12.8 0"/></svg>Power</button>
+        </div>
+
+    </div>
+
+</div>
+<div id="desktop-menu" class="taskbar-menu">
+
+<button onclick="location.reload()">Refresh</button>
+
+<button onclick="alert('Create Folder coming soon')">
+New Folder
+</button>
+
+<button id="desktop-settings-btn">
+Settings
+</button>
+
+<button onclick="openAbout()">
+About Samurai OS
+</button>
+
+</div>
+
+<div id="toast-container"></div>
+
+<div id="window-switcher" class="hidden">
+    <div id="window-switcher-cards"></div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/homescreen.js"></script>
+
+</body>
+</html>
