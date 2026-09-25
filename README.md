@@ -12,7 +12,7 @@ The project is built to experiment with **UI design, window management, and desk
 ## 🌐 Live Demo
 
 👉 **Try Mr.Fernando OS in your browser:**
-[View my live portfolio here!](https://Andrew-Fernando-15.github.io/Portfolio/)
+[View my live portfolio here!](https://Andrew-Fernando-15.github.io/Portfolio-win11/)
 
 ---
 
